@@ -19,7 +19,7 @@ class Solution {
         return (int) low;
     }
 
-    long gcd(long a,long b) {
+    public long gcd(long a,long b) {
         while(b!=0){
             long temp=b;
             b=a%b;
@@ -28,7 +28,7 @@ class Solution {
         return a;
     }
 
-    long lcm(long a,long b){
+    public long lcm(long a,long b){
         return (a/gcd(a,b))*b;
     }
 }
